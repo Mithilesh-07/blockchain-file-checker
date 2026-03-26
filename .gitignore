@@ -1,0 +1,6 @@
+node_modules/
+.deps/
+.states/
+artifacts/
+__pycache__/
+.env

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain File Integrity Checker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>📁 Blockchain File Integrity Checker</h1>
+
+<div class="box">
+    <h2>Upload File (Mint NFT)</h2>
+    <input type="file" id="uploadFile">
+    <button onclick="upload()">Upload</button>
+</div>
+
+<div class="box">
+    <h2>Verify File</h2>
+    <input type="file" id="verifyFile">
+    <input type="number" id="tokenId" placeholder="Token ID">
+    <button onclick="verify()">Verify</button>
+</div>
+
+<h3 id="result"></h3>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
